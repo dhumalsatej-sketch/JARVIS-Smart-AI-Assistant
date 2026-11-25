@@ -1,0 +1,64 @@
+
+# Python environments
+.venv/
+.venv311/
+.venv311_new/
+venv/
+env/
+
+# Python runtime files
+__pycache__/
+*.py[cod]
+Lib/
+DLLs/
+Scripts/
+include/
+Include/
+Doc/
+tcl/
+abi3t-compat/
+libs/
+python.exe
+pythonw.exe
+python*.dll
+vcruntime*.dll
+
+# Secrets and credentials
+.env
+.env.*
+secrets.json
+*api_key*
+
+# Personal databases and memory
+*.db
+*.sqlite
+*.sqlite3
+jarvis_voice_address_settings.json
+
+# Recordings and personal media
+Recordings/
+recordings/
+photos/
+*.wav
+*.mp3
+
+# Logs
+*.log
+
+# Temporary profiles
+edge_debug_profile/
+
+# IDE
+.vscode/
+.idea/
+
+# Backup versions
+*.before_*
+jarvis_backup.py
+
+# Installer files
+OllamaSetup.exe
+
+# OS
+Thumbs.db
+.DS_Store

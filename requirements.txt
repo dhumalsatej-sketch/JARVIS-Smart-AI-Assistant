@@ -1,0 +1,15 @@
+SpeechRecognition==3.17.0
+pywin32==312
+psutil==7.2.2
+screen-brightness-control==0.27.2
+openai==3.42.0
+PyAutoGUI==0.9.54
+requests==2.34.2
+wikipedia==1.4.0
+pycaw==20260927
+pyperclip==1.11.0
+pywinauto==0.6.9
+opencv-python==5.1.0.95
+numpy==2.4.6
+yt-dlp==2026.11.23
+PyQt5==5.15.11
